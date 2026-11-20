@@ -1,0 +1,207 @@
+{
+  "world_name": "The Verdant Spire",
+  "environment": "fantasy forest",
+  "mood": "mysterious",
+  "lighting": {
+    "primary_light_source": "twin moons (silver and amber)",
+    "sky_color": "violet",
+    "time_of_day": "eternal twilight",
+    "ambient_glow": "electric blue (bioluminescent fungi)"
+  },
+  "objects": [
+    {
+      "id": "ancient_ironwood_tree",
+      "name": "Ancient Ironwood Tree",
+      "category": "vegetation",
+      "description": "Colossal trees rising thousands of meters, their canopies forming a second sky. Roots create natural archways and bridges across the forest floor.",
+      "scale": "colossal",
+      "quantity": "many",
+      "colors": [
+        "dark brown",
+        "deep grey bark",
+        "emerald green canopy"
+      ],
+      "special_property": "Hollow trunks large enough to house entire villages",
+      "placement": "Throughout the entire world, forming the primary landscape"
+    },
+    {
+      "id": "hollow_trunk_village",
+      "name": "Hollow Trunk Village",
+      "category": "structure",
+      "description": "Communities built entirely inside the hollow trunks of ancient ironwood trees, with glowing windows visible from outside.",
+      "scale": "large",
+      "quantity": "many",
+      "colors": [
+        "warm amber light",
+        "brown wood",
+        "golden windows"
+      ],
+      "special_property": "Entirely contained within living trees",
+      "placement": "Inside the trunks of the largest ironwood trees"
+    },
+    {
+      "id": "bioluminescent_fungi",
+      "name": "Bioluminescent Fungi",
+      "category": "vegetation",
+      "description": "Carpets of electric-blue mushrooms and fungi that pulse softly with light across the entire forest floor.",
+      "scale": "small",
+      "quantity": "countless",
+      "colors": [
+        "electric blue",
+        "cyan",
+        "soft white glow"
+      ],
+      "special_property": "Pulses rhythmically, reacting to air movement",
+      "placement": "Forest floor throughout the world"
+    },
+    {
+      "id": "silver_moon",
+      "name": "Silver Moon",
+      "category": "celestial",
+      "description": "One of two moons hanging low in the violet sky, casting pale silver light and creating double shadows with its twin.",
+      "scale": "colossal",
+      "quantity": "singular",
+      "colors": [
+        "pale silver",
+        "white"
+      ],
+      "special_property": "Creates double shadows together with the amber moon",
+      "placement": "Sky"
+    },
+    {
+      "id": "amber_moon",
+      "name": "Amber Moon",
+      "category": "celestial",
+      "description": "The second of two low-hanging moons, casting warm amber light that blends with the silver moon's glow throughout the twilight.",
+      "scale": "colossal",
+      "quantity": "singular",
+      "colors": [
+        "deep amber",
+        "warm gold"
+      ],
+      "special_property": "Creates double shadows together with the silver moon",
+      "placement": "Sky"
+    },
+    {
+      "id": "root_archway",
+      "name": "Root Archway",
+      "category": "natural_feature",
+      "description": "Natural archways and bridges formed by the massive surface roots of the ironwood trees, used as paths between areas.",
+      "scale": "large",
+      "quantity": "many",
+      "colors": [
+        "dark brown",
+        "moss green",
+        "grey"
+      ],
+      "special_property": "Naturally formed — no construction required",
+      "placement": "Forest floor, connecting tree clusters"
+    },
+    {
+      "id": "inverted_waterfall",
+      "name": "Inverted Waterfall",
+      "category": "natural_feature",
+      "description": "Streams of water rising upward in slow spirals toward the canopy due to magnetic anomalies, evaporating into prismatic clouds.",
+      "scale": "large",
+      "quantity": "few",
+      "colors": [
+        "clear blue",
+        "prismatic rainbow mist",
+        "white vapour"
+      ],
+      "special_property": "Flows upward against gravity due to magnetic field anomalies; creates prismatic clouds at the canopy",
+      "placement": "Scattered across the forest, near magnetic anomaly zones"
+    },
+    {
+      "id": "stoneweaver_ruins",
+      "name": "Stoneweaver Ruins",
+      "category": "structure",
+      "description": "Ruins of an ancient civilization of sound-based builders, their carved stone halls now covered in moss and shadow among the tree roots.",
+      "scale": "massive",
+      "quantity": "many",
+      "colors": [
+        "grey stone",
+        "dark moss green",
+        "deep shadow"
+      ],
+      "special_property": "Built using sound-based construction tools; still resonates faintly",
+      "placement": "Buried and scattered among the ironwood tree roots"
+    },
+    {
+      "id": "lumenstone",
+      "name": "Lumenstone",
+      "category": "artifact",
+      "description": "Crystallized fragments of fallen moonlight used as currency, glowing brighter the older they are.",
+      "scale": "tiny",
+      "quantity": "countless",
+      "colors": [
+        "moonlight white",
+        "soft gold",
+        "silver glow"
+      ],
+      "special_property": "Glow intensifies with age; crystallized moonlight",
+      "placement": "Carried by inhabitants; traded in marketplace pavilions"
+    },
+    {
+      "id": "marketplace_pavilion",
+      "name": "Marketplace Pavilion",
+      "category": "structure",
+      "description": "Trading platforms suspended between tree trunks high above the forest floor, where merchants gather.",
+      "scale": "medium",
+      "quantity": "few",
+      "colors": [
+        "aged wood",
+        "lantern orange",
+        "canvas beige"
+      ],
+      "special_property": "Suspended between trunks with no ground connection",
+      "placement": "Mid-canopy level, strung between major ironwood trunks"
+    }
+  ],
+  "characters": [
+    {
+      "id": "skyrider_eagle",
+      "name": "Skyrider Eagle",
+      "type": "creature",
+      "description": "Giant eagles that serve as mounts, nesting in the uppermost canopy branches, bonded to families across generations.",
+      "role": "mount and companion"
+    },
+    {
+      "id": "villager_merchant",
+      "name": "Villager / Merchant",
+      "type": "humanoid",
+      "description": "Inhabitants of the hollow trunk villages who trade using lumenstones and live in harmony with the forest.",
+      "role": "trader and inhabitant"
+    }
+  ],
+  "spatial_relationships": [
+    "Ironwood trees form the vertical axis of the world — villages at mid-trunk, canopy nesting above, roots and ruins below",
+    "The forest floor (fungi, roots, ruins) sits at the base; the marketplace pavilions are at mid-height; Skyrider nests at the very top",
+    "Inverted waterfalls connect floor level to canopy level, rising through the spaces between trunks",
+    "Root archways connect tree clusters at ground level, forming a web of natural paths",
+    "Twin moons are visible through gaps in the canopy, framed by the highest branches"
+  ],
+  "color_palette": {
+    "dominant": [
+      "deep violet sky",
+      "dark forest green",
+      "warm amber light",
+      "dark brown bark"
+    ],
+    "accent": [
+      "electric blue fungi glow",
+      "silver moonlight",
+      "amber moonlight",
+      "prismatic waterfall mist"
+    ],
+    "atmosphere": "A deeply layered world — dark and ancient below, warm and inhabited at mid-level, open and celestial above. The double moonlight creates shifting, overlapping shadows with a dreamlike quality."
+  },
+  "_meta": {
+    "source_session": "session_1793264774",
+    "source_file": "data\\dream.json",
+    "world_name": "Generated World",
+    "extracted_at": "2026-10-29T09:06:14.754871+00:00",
+    "model": "demo",
+    "mode": "demo"
+  }
+}

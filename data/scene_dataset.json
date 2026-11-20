@@ -1,0 +1,126 @@
+{
+  "dataset_version": "1.0.0",
+  "coverage": {
+    "simple_environments": [
+      "cozy bedroom at sunset",
+      "minimal studio with a desk and lamp",
+      "small reading nook with a chair and rug",
+      "sunlit kitchen with a table and two stools"
+    ],
+    "complex_environments": [
+      "large library with stacked shelves, reading tables, and a central chandelier",
+      "forest temple with wooden bridges, lanterns, and a waterfall",
+      "cyberpunk workspace with monitors, stations, and neon partitions",
+      "multi-room villa with courtyard, lounge, and garden"
+    ],
+    "multiple_objects": [
+      "bed, nightstand, lamp, wardrobe, bookshelf, window",
+      "table, chair, rug, lamp, plant, painting",
+      "desk, monitor, chair, shelf, plant, curtain",
+      "tree, rock, path, lantern, bench, bridge"
+    ],
+    "spatial_relationships": [
+      "bed is placed against the wall opposite the window",
+      "lamp sits on the nightstand beside the bed",
+      "chair faces the desk and is aligned with the window",
+      "bench is placed under the tree beside the path",
+      "rug sits under the table and chairs, leaving a clear aisle"
+    ],
+    "materials_and_colours": [
+      "walnut wood, linen, brass, glass, stone, ceramic, metal, fabric",
+      "warm amber, soft ivory, deep walnut, moss green, slate grey, blue steel, terracotta",
+      "matte concrete, polished brass, rough stone, woven fabric, satin curtains"
+    ],
+    "ambiguous_descriptions": [
+      "a quiet room with a warm glow and a few useful pieces",
+      "a small natural space with light, texture, and objects around it",
+      "an elegant place with a soft mood and some furniture near the wall",
+      "a calm interior with a lot of things that feel lived in"
+    ]
+  },
+  "examples": [
+    {
+      "id": "simple_bedroom_sunset",
+      "complexity": "simple",
+      "description": "A cozy bedroom at sunset with a bed, lamp, and small table.",
+      "objects": [
+        "double bed",
+        "table lamp",
+        "nightstand",
+        "window"
+      ],
+      "spatial_relationships": [
+        "The bed sits against the wall opposite the window.",
+        "The lamp is on the nightstand beside the bed."
+      ],
+      "materials": ["wood", "linen", "brass", "glass"],
+      "colors": ["warm amber", "soft white", "walnut brown", "beige"],
+      "ambiguous_description": false
+    },
+    {
+      "id": "complex_library_evening",
+      "complexity": "complex",
+      "description": "A large library with shelves, reading tables, a rug, and a central chandelier.",
+      "objects": [
+        "bookshelf",
+        "reading desk",
+        "chair",
+        "rug",
+        "chandelier",
+        "plant"
+      ],
+      "spatial_relationships": [
+        "Bookshelves line the walls in rows.",
+        "The reading desk sits near the window with a chair facing it.",
+        "The rug sits under the central table, leaving the aisle clear."
+      ],
+      "materials": ["oak", "leather", "brass", "wool", "glass"],
+      "colors": ["deep mahogany", "cream", "gold", "forest green"],
+      "ambiguous_description": false
+    },
+    {
+      "id": "ambiguous_living_space",
+      "complexity": "simple",
+      "description": "A quiet room with a warm glow and a few useful pieces.",
+      "objects": [
+        "sofa",
+        "coffee table",
+        "floor lamp",
+        "side table"
+      ],
+      "spatial_relationships": [
+        "The sofa is arranged to face the center of the room.",
+        "The coffee table is placed in front of the sofa."
+      ],
+      "materials": ["fabric", "wood", "metal"],
+      "colors": ["muted grey", "warm tan", "bronze"],
+      "ambiguous_description": true
+    },
+    {
+      "id": "garden_path_with_trees",
+      "complexity": "complex",
+      "description": "A small garden path with a bench, a tree, a lantern, and a stone wall behind it.",
+      "objects": [
+        "tree",
+        "bench",
+        "lantern",
+        "stone wall",
+        "path"
+      ],
+      "spatial_relationships": [
+        "The bench sits beside the path under the tree.",
+        "The lantern is placed near the path to light the entrance.",
+        "The stone wall forms the back edge of the space."
+      ],
+      "materials": ["stone", "wood", "metal", "earth"],
+      "colors": ["moss green", "stone grey", "rustic brown", "soft gold"],
+      "ambiguous_description": false
+    }
+  ],
+  "notes": [
+    "The dataset intentionally mixes simple and complex scenes.",
+    "Multiple-object prompts include clear relative positions and object-to-object relationships.",
+    "Material and colour metadata is included so scene generation can vary the visual output.",
+    "Ambiguous wording is included to test scene reasoning and layout inference."
+  ]
+}

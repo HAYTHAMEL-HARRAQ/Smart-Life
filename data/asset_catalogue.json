@@ -1,0 +1,281 @@
+{
+  "catalogue_version": "0.1.0",
+  "description": "SMARTLIFE asset catalogue — maps stable IDs to 3D models. Sources: Objaverse, custom, procedural.",
+  "assets": [
+    {
+      "id": "bed_double_01",
+      "name": "Double Bed",
+      "category": "furniture",
+      "tags": ["bed", "bedroom", "sleep", "cozy"],
+      "source": "objaverse",
+      "file_path": "assets/models/bed_double_01.glb",
+      "dimensions": { "width": 1.8, "height": 0.6, "depth": 2.1 },
+      "pivot": "bottom_center",
+      "description": "A comfortable double bed with a padded headboard and thick duvet."
+    },
+    {
+      "id": "nightstand_01",
+      "name": "Nightstand",
+      "category": "furniture",
+      "tags": ["table", "bedroom", "small", "storage"],
+      "source": "objaverse",
+      "file_path": "assets/models/nightstand_01.glb",
+      "dimensions": { "width": 0.5, "height": 0.55, "depth": 0.4 },
+      "pivot": "bottom_center",
+      "description": "A small wooden nightstand with a drawer."
+    },
+    {
+      "id": "desk_wooden_01",
+      "name": "Wooden Desk",
+      "category": "furniture",
+      "tags": ["desk", "work", "study", "bedroom"],
+      "source": "objaverse",
+      "file_path": "assets/models/desk_wooden_01.glb",
+      "dimensions": { "width": 1.2, "height": 0.75, "depth": 0.6 },
+      "pivot": "bottom_center",
+      "description": "A simple wooden writing desk with a drawer."
+    },
+    {
+      "id": "chair_desk_01",
+      "name": "Desk Chair",
+      "category": "furniture",
+      "tags": ["chair", "seat", "desk", "work"],
+      "source": "objaverse",
+      "file_path": "assets/models/chair_desk_01.glb",
+      "dimensions": { "width": 0.5, "height": 0.85, "depth": 0.5 },
+      "pivot": "bottom_center",
+      "description": "A wooden desk chair with a fabric seat cushion."
+    },
+    {
+      "id": "bookshelf_tall_01",
+      "name": "Tall Bookshelf",
+      "category": "furniture",
+      "tags": ["shelf", "books", "storage", "tall"],
+      "source": "objaverse",
+      "file_path": "assets/models/bookshelf_tall_01.glb",
+      "dimensions": { "width": 0.8, "height": 1.8, "depth": 0.3 },
+      "pivot": "bottom_center",
+      "description": "A tall wooden bookshelf with five shelves, filled with books."
+    },
+    {
+      "id": "lamp_table_01",
+      "name": "Table Lamp",
+      "category": "lighting",
+      "tags": ["lamp", "light", "warm", "cozy", "bedroom"],
+      "source": "objaverse",
+      "file_path": "assets/models/lamp_table_01.glb",
+      "dimensions": { "width": 0.2, "height": 0.45, "depth": 0.2 },
+      "pivot": "bottom_center",
+      "description": "A warm-toned table lamp with a fabric shade."
+    },
+    {
+      "id": "lamp_floor_01",
+      "name": "Floor Lamp",
+      "category": "lighting",
+      "tags": ["lamp", "light", "floor", "tall", "reading"],
+      "source": "objaverse",
+      "file_path": "assets/models/lamp_floor_01.glb",
+      "dimensions": { "width": 0.35, "height": 1.6, "depth": 0.35 },
+      "pivot": "bottom_center",
+      "description": "A tall standing floor lamp with an arched arm and warm bulb."
+    },
+    {
+      "id": "rug_rectangle_01",
+      "name": "Rectangular Rug",
+      "category": "decor",
+      "tags": ["rug", "carpet", "floor", "cozy", "soft"],
+      "source": "objaverse",
+      "file_path": "assets/models/rug_rectangle_01.glb",
+      "dimensions": { "width": 2.0, "height": 0.02, "depth": 1.5 },
+      "pivot": "bottom_center",
+      "description": "A soft woven rug with warm-toned geometric patterns."
+    },
+    {
+      "id": "window_arched_01",
+      "name": "Arched Window",
+      "category": "architecture",
+      "tags": ["window", "light", "arch", "wall"],
+      "source": "procedural",
+      "file_path": null,
+      "dimensions": { "width": 1.0, "height": 1.6, "depth": 0.15 },
+      "pivot": "bottom_center",
+      "description": "An arched window letting in natural light. Rendered as a wall cutout with a glow plane."
+    },
+    {
+      "id": "curtain_pair_01",
+      "name": "Curtain Pair",
+      "category": "decor",
+      "tags": ["curtain", "window", "fabric", "cozy"],
+      "source": "objaverse",
+      "file_path": "assets/models/curtain_pair_01.glb",
+      "dimensions": { "width": 1.4, "height": 2.0, "depth": 0.1 },
+      "pivot": "top_center",
+      "description": "A pair of light fabric curtains, slightly parted."
+    },
+    {
+      "id": "plant_potted_01",
+      "name": "Potted Plant",
+      "category": "nature",
+      "tags": ["plant", "green", "pot", "indoor", "decor"],
+      "source": "objaverse",
+      "file_path": "assets/models/plant_potted_01.glb",
+      "dimensions": { "width": 0.3, "height": 0.5, "depth": 0.3 },
+      "pivot": "bottom_center",
+      "description": "A small potted indoor plant with broad green leaves."
+    },
+    {
+      "id": "picture_frame_01",
+      "name": "Picture Frame",
+      "category": "decor",
+      "tags": ["frame", "art", "wall", "decoration"],
+      "source": "objaverse",
+      "file_path": "assets/models/picture_frame_01.glb",
+      "dimensions": { "width": 0.5, "height": 0.4, "depth": 0.03 },
+      "pivot": "center",
+      "description": "A framed painting with a simple wooden border."
+    },
+    {
+      "id": "wardrobe_01",
+      "name": "Wardrobe",
+      "category": "furniture",
+      "tags": ["wardrobe", "closet", "storage", "clothes", "tall"],
+      "source": "objaverse",
+      "file_path": "assets/models/wardrobe_01.glb",
+      "dimensions": { "width": 1.0, "height": 2.0, "depth": 0.55 },
+      "pivot": "bottom_center",
+      "description": "A wooden wardrobe with two doors and interior shelves."
+    },
+    {
+      "id": "pillow_decorative_01",
+      "name": "Decorative Pillow",
+      "category": "decor",
+      "tags": ["pillow", "cushion", "cozy", "soft", "bed"],
+      "source": "objaverse",
+      "file_path": "assets/models/pillow_decorative_01.glb",
+      "dimensions": { "width": 0.4, "height": 0.12, "depth": 0.4 },
+      "pivot": "bottom_center",
+      "description": "A soft decorative throw pillow in warm tones."
+    },
+    {
+      "id": "mug_ceramic_01",
+      "name": "Ceramic Mug",
+      "category": "props",
+      "tags": ["mug", "cup", "drink", "cozy", "small"],
+      "source": "objaverse",
+      "file_path": "assets/models/mug_ceramic_01.glb",
+      "dimensions": { "width": 0.1, "height": 0.1, "depth": 0.1 },
+      "pivot": "bottom_center",
+      "description": "A ceramic coffee mug, warm earth tones."
+    },
+    {
+      "id": "candle_01",
+      "name": "Candle",
+      "category": "lighting",
+      "tags": ["candle", "fire", "warm", "cozy", "romantic"],
+      "source": "objaverse",
+      "file_path": "assets/models/candle_01.glb",
+      "dimensions": { "width": 0.08, "height": 0.15, "depth": 0.08 },
+      "pivot": "bottom_center",
+      "description": "A pillar candle with a flickering warm flame."
+    },
+    {
+      "id": "tree_large_01",
+      "name": "Large Tree",
+      "category": "nature",
+      "tags": ["tree", "outdoor", "forest", "large", "vegetation"],
+      "source": "objaverse",
+      "file_path": "assets/models/tree_large_01.glb",
+      "dimensions": { "width": 4.0, "height": 8.0, "depth": 4.0 },
+      "pivot": "bottom_center",
+      "description": "A large deciduous tree with a full canopy."
+    },
+    {
+      "id": "rock_cluster_01",
+      "name": "Rock Cluster",
+      "category": "nature",
+      "tags": ["rock", "stone", "outdoor", "natural"],
+      "source": "objaverse",
+      "file_path": "assets/models/rock_cluster_01.glb",
+      "dimensions": { "width": 1.5, "height": 0.8, "depth": 1.2 },
+      "pivot": "bottom_center",
+      "description": "A cluster of natural-looking rocks and boulders."
+    },
+    {
+      "id": "sofa_two_seat_01",
+      "name": "Two-Seat Sofa",
+      "category": "furniture",
+      "tags": ["sofa", "couch", "seat", "living", "cozy"],
+      "source": "objaverse",
+      "file_path": "assets/models/sofa_two_seat_01.glb",
+      "dimensions": { "width": 1.6, "height": 0.8, "depth": 0.8 },
+      "pivot": "bottom_center",
+      "description": "A comfortable two-seat sofa with soft cushions."
+    },
+    {
+      "id": "coffee_table_01",
+      "name": "Coffee Table",
+      "category": "furniture",
+      "tags": ["table", "living", "low", "coffee"],
+      "source": "objaverse",
+      "file_path": "assets/models/coffee_table_01.glb",
+      "dimensions": { "width": 0.9, "height": 0.4, "depth": 0.5 },
+      "pivot": "bottom_center",
+      "description": "A low wooden coffee table with rounded edges."
+    },
+    {
+      "id": "crystal_cluster_01",
+      "name": "Luminous Crystal Cluster",
+      "category": "fantasy",
+      "tags": ["crystal", "magic", "mineral", "glowing", "fantasy", "space"],
+      "source": "procedural",
+      "file_path": null,
+      "dimensions": { "width": 1.8, "height": 2.4, "depth": 1.8 },
+      "pivot": "bottom_center",
+      "description": "A cluster of faceted crystals with a softly glowing core."
+    },
+    {
+      "id": "portal_ring_01",
+      "name": "Ancient Portal Ring",
+      "category": "fantasy",
+      "tags": ["portal", "magic", "doorway", "fantasy", "glowing", "stone"],
+      "source": "procedural",
+      "file_path": null,
+      "dimensions": { "width": 2.4, "height": 3.0, "depth": 0.3 },
+      "pivot": "bottom_center",
+      "description": "A standing stone ring framing a shimmering magical doorway."
+    },
+    {
+      "id": "mushroom_glowing_01",
+      "name": "Giant Bioluminescent Mushroom",
+      "category": "nature",
+      "tags": ["mushroom", "fungus", "glowing", "forest", "magic", "fantasy", "bioluminescent"],
+      "source": "procedural",
+      "file_path": null,
+      "dimensions": { "width": 1.4, "height": 2.0, "depth": 1.4 },
+      "pivot": "bottom_center",
+      "description": "A giant mushroom with a luminous cap and delicate glowing spots."
+    },
+    {
+      "id": "floating_island_01",
+      "name": "Floating Garden Island",
+      "category": "fantasy",
+      "tags": ["island", "floating", "landscape", "fantasy", "rock", "sky", "garden"],
+      "source": "procedural",
+      "file_path": null,
+      "dimensions": { "width": 4.0, "height": 1.8, "depth": 4.0 },
+      "pivot": "bottom_center",
+      "description": "A small floating chunk of earth with a grassy crown and rocky underside."
+    },
+    {
+      "id": "cloud_cluster_01",
+      "name": "Iridescent Cloud Cluster",
+      "category": "fantasy",
+      "tags": ["cloud", "sky", "floating", "dreamy", "fantasy", "soft"],
+      "source": "procedural",
+      "file_path": null,
+      "dimensions": { "width": 3.0, "height": 1.4, "depth": 2.0 },
+      "pivot": "center",
+      "description": "A soft cluster of floating clouds with subtle iridescent edges."
+    }
+  ]
+}

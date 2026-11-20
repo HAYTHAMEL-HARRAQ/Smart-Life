@@ -1,0 +1,17 @@
+# SMARTLIFE Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+# FastAPI and server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# Hugging Face local scene planner
+transformers>=4.44.0
+accelerate>=0.26.0
+torch>=2.0.0
+safetensors>=0.4.0
+hf_xet>=1.1.0
+
+# Optional OpenAI-compatible scene planner
+# openai>=1.0.0

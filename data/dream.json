@@ -1,0 +1,19 @@
+{
+  "world_name": "Generated World",
+  "world_settings": {
+    "environment": "auto-detected",
+    "mood": "auto-detected"
+  },
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Create a cozy bedroom at sunset with soft amber lighting, double bed, wooden furniture, and evening glow through the window."
+    },
+    {
+      "role": "assistant",
+      "content": "I've generated a 3D scene based on your description."
+    }
+  ],
+  "final_description": "Create a cozy bedroom at sunset with soft amber lighting, double bed, wooden furniture, and evening glow through the window.",
+  "session_id": "session_1793264774"
+}

@@ -1,0 +1,232 @@
+{
+  "world_name": "Ancient Forest Sanctuary",
+  "room": {
+    "width": 10.0,
+    "depth": 10.0,
+    "height": 8.0,
+    "floor_color": "#2d4a2d",
+    "wall_color": "#1a2f1a",
+    "ceiling_color": "#0f1f0f"
+  },
+  "placed_assets": [
+    {
+      "asset_id": "plant_potted_01",
+      "instance_id": "ancient_tree_1",
+      "position": [
+        0,
+        0,
+        -3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        4,
+        6,
+        4
+      ],
+      "placement_reason": "Central ancient tree"
+    },
+    {
+      "asset_id": "plant_potted_01",
+      "instance_id": "ancient_tree_2",
+      "position": [
+        -3.5,
+        0,
+        2
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        3,
+        5,
+        3
+      ],
+      "placement_reason": "Left guardian tree"
+    },
+    {
+      "asset_id": "plant_potted_01",
+      "instance_id": "ancient_tree_3",
+      "position": [
+        3.5,
+        0,
+        2
+      ],
+      "rotation": [
+        0,
+        -30,
+        0
+      ],
+      "scale": [
+        3,
+        5,
+        3
+      ],
+      "placement_reason": "Right guardian tree"
+    },
+    {
+      "asset_id": "plant_potted_01",
+      "instance_id": "shrub_1",
+      "position": [
+        -2,
+        0,
+        -1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.5,
+        1
+      ],
+      "placement_reason": "Forest shrub"
+    },
+    {
+      "asset_id": "plant_potted_01",
+      "instance_id": "shrub_2",
+      "position": [
+        2,
+        0,
+        -1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1.5,
+        1
+      ],
+      "placement_reason": "Forest shrub"
+    },
+    {
+      "asset_id": "rug_rectangle_01",
+      "instance_id": "moss_patch_1",
+      "position": [
+        0,
+        0.01,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        3,
+        1,
+        3
+      ],
+      "placement_reason": "Mossy clearing"
+    },
+    {
+      "asset_id": "candle_01",
+      "instance_id": "forest_lantern_1",
+      "position": [
+        1.5,
+        1.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "placement_reason": "Forest lantern"
+    },
+    {
+      "asset_id": "candle_01",
+      "instance_id": "forest_lantern_2",
+      "position": [
+        -1.5,
+        1.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "placement_reason": "Forest lantern"
+    }
+  ],
+  "lighting": {
+    "ambient": {
+      "color": "#4a6a4a",
+      "intensity": 0.4
+    },
+    "directional": {
+      "color": "#88aa44",
+      "intensity": 0.6,
+      "position": [
+        3,
+        6,
+        3
+      ],
+      "cast_shadows": true
+    },
+    "point_lights": [
+      {
+        "color": "#66ff88",
+        "intensity": 0.4,
+        "position": [
+          0,
+          1,
+          0
+        ],
+        "distance": 4
+      }
+    ],
+    "background_color": "#0a1a0a"
+  },
+  "mood": {
+    "name": "mystical forest",
+    "fog": {
+      "color": "#1a3a1a",
+      "near": 6,
+      "far": 18
+    },
+    "tone_mapping_exposure": 1.0
+  },
+  "camera": {
+    "position": [
+      6,
+      4,
+      6
+    ],
+    "target": [
+      0,
+      2,
+      0
+    ],
+    "fov": 55
+  },
+  "_meta": {
+    "prompt": "Create a cozy bedroom at sunset with soft amber lighting, double bed, wooden furniture, and evening glow through the window.",
+    "catalogue_path": "data\\asset_catalogue.json",
+    "mode": "demo",
+    "model": "demo",
+    "generated_at": "2026-10-29T09:06:15.178539+00:00",
+    "validation_warnings": []
+  }
+}

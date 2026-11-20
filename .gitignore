@@ -1,0 +1,54 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Large model weights and download caches
+*.pth
+*.safetensors
+*.gguf
+*.bin
+*.incomplete
+*.lock
+*.crdownload
+.cache/
+Wan2.2-T2V-A14B/
+data/generated_videos/
+*.mp4
+
+# Repository-provided LFS placeholders; download these separately on GPU laptop
+Wan2.2/Wan2.2-TI2V-5B/assets/*.png
+Wan2.2/Wan2.2-TI2V-5B/examples/i2v_input.JPG
+Wan2.2/Wan2.2-TI2V-5B/google/umt5-xxl/spiece.model
+Wan2.2/Wan2.2-TI2V-5B/google/umt5-xxl/tokenizer.json

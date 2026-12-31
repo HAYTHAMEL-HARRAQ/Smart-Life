@@ -1,3 +1,5 @@
+<img src="docs/animation.svg" width="100%" alt="A sentence about a dream is written word by word while the floating island it describes builds itself.">
+
 # SMARTLIFE
 
 SMARTLIFE turns a written dream into a 3D scene using the local asset catalogue.
